@@ -15,10 +15,10 @@ const data = fetched ?? sampleData()
 const isSample = !fetched
 
 const THEMES = {
-  light: { card: '#FBF3EC', tile: '#F5E8E1', border: '#EAD3CC', text: '#1E0B0C', muted: '#7A5E5A', accent: '#E1141A', shades: ['#F1E2DD', '#F7C6BF', '#F08A80', '#E1141A', '#9A0B10'] },
-  dark: { card: '#140A0B', tile: '#1E1011', border: '#2E1A1C', text: '#FBF3EC', muted: '#A98F8B', accent: '#FF3B40', shades: ['#24100F', '#5A0D12', '#9A1218', '#E1141A', '#FF5A5E'] },
+  light: { card: '#EFF5FD', tile: '#E3EDFA', border: '#C9DAF0', text: '#0A1526', muted: '#556983', accent: '#1463E1', shades: ['#DDE8F5', '#B5D3FA', '#74AAF2', '#1463E1', '#0B3A94'] },
+  dark: { card: '#080E1A', tile: '#0E1828', border: '#1A2A42', text: '#EFF5FD', muted: '#8B9DB8', accent: '#3B8BFF', shades: ['#0F1C30', '#0D2F66', '#1249A3', '#1F6FEB', '#6CB0FF'] },
 }
-const LANGUAGE_COLORS = { C: '#8A8A8A', 'C++': '#F34B7D', Python: '#3572A5', TypeScript: '#3178C6', JavaScript: '#E8C62A', HTML: '#E34C26', CSS: '#8A5CC7', Vue: '#41B883', Go: '#00ADD8', Kotlin: '#A97BFF', 'Jupyter Notebook': '#DA5B0B', Dockerfile: '#5B8296', Other: '#A98F8B' }
+const LANGUAGE_COLORS = { C: '#8A8A8A', 'C++': '#F34B7D', Python: '#3572A5', TypeScript: '#3178C6', JavaScript: '#E8C62A', HTML: '#E34C26', CSS: '#8A5CC7', Vue: '#41B883', Go: '#00ADD8', Kotlin: '#A97BFF', 'Jupyter Notebook': '#DA5B0B', Dockerfile: '#5B8296', Other: '#8B9DB8' }
 const LOOP = 14
 
 // ---------- helpers ----------
@@ -131,8 +131,8 @@ const face = await readFace()
 
 function header(t, mode) {
   const ramp = mode === 'dark'
-    ? ['#3A0D10', t.shades[1], '#7C1015', t.shades[2], '#C0131A', t.shades[3], '#FF8A85']
-    : [t.shades[4], '#BE1015', t.shades[3], '#E9504D', t.shades[2], '#F2A097', '#F5B5AC']
+    ? ['#0D2347', t.shades[1], '#103D85', t.shades[2], '#175CC8', t.shades[3], '#9CCBFF']
+    : [t.shades[4], '#104FBB', t.shades[3], '#4487EA', t.shades[2], '#8FBBF5', '#A5C9F8']
   const cell = 9.2, left = 46, top = 26
   const at = i => [left + (i % GRID) * cell, top + Math.floor(i / GRID) * cell]
   const empty = `<path fill="${t.shades[0]}" d="${face.map((_, i) => squarePath(...at(i), 7.8)).join('')}"/>`
@@ -207,7 +207,7 @@ const bySlug = new Map(Object.values(simpleIcons).map(icon => [icon.slug, icon])
 const DRAWN = {
   linkedin: { hex: '0A66C2', path: 'M3 1h18a2 2 0 0 1 2 2v18a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2zM4.6 9.4v10h3v-10zM6.1 4.6a1.75 1.75 0 1 0 0 3.5 1.75 1.75 0 0 0 0-3.5zM9.6 9.4v10h3v-5.2c0-1.5.7-2.3 1.9-2.3s1.8.8 1.8 2.3v5.2h3v-5.8c0-2.8-1.5-4.4-3.8-4.4-1.4 0-2.4.6-2.9 1.6V9.4z', evenodd: true },
   seaborn: { hex: '4C8CB5', line: 'M12 1.5a10.5 10.5 0 1 0 0 21 10.5 10.5 0 0 0 0-21zM2.5 15c3-7 5-7 7.500-2.500s4.500 3 6-1 3-4 5.500-1.500M4 18.500c4-3 6-2.500 8.500-.5s5 1.500 7.500-1' },
-  portfolio: { hex: 'E1141A', line: 'M12 1.500a10.500 10.500 0 1 0 0 21 10.500 10.500 0 0 0 0-21zM1.500 12h21M12 1.500c-6 6-6 15 0 21M12 1.500c6 6 6 15 0 21' },
+  portfolio: { hex: '1F6FEB', line: 'M12 1.500a10.500 10.500 0 1 0 0 21 10.500 10.500 0 0 0 0-21zM1.500 12h21M12 1.500c-6 6-6 15 0 21M12 1.500c6 6 6 15 0 21' },
 }
 function icon(t, slug, x, y, size) {
   const logo = DRAWN[slug] ?? bySlug.get(slug)
@@ -260,7 +260,7 @@ function languageShares() {
   return shares
 }
 const shares = languageShares()
-const languageColor = name => LANGUAGE_COLORS[name] ?? '#A98F8B'
+const languageColor = name => LANGUAGE_COLORS[name] ?? '#8B9DB8'
 function languages(t) {
   const squares = shares.flatMap(l => Array(l.count).fill(languageColor(l.name)))
   const step = 29, x0 = 40, y0 = 82
