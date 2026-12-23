@@ -14,11 +14,11 @@
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Stats: 480 commits, 10 pull requests, 1 issue, 284 stars, 45 repos."></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: C 39%, C++ 15%, TypeScript 13%, Python 12%, JavaScript 8%, HTML 6%, Other 7%."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: C 38%, C++ 15%, TypeScript 13%, Python 12%, JavaScript 9%, HTML 6%, Other 7%."></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="308 contributions in the last year. Current streak 0 days, longest streak 9 days."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="309 contributions in the last year. Current streak 1 day, longest streak 9 days."></picture>
 </p>
 
 <p align="center">
