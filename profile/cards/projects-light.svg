@@ -14,6 +14,6 @@ text{font-family:JBM,ui-monospace,monospace;white-space:pre}
 @keyframes early{0%{opacity:0}2%,12%{opacity:1}16%,100%{opacity:0}}
 @keyframes sweep{0%{opacity:0}1.5%{opacity:.55}4%,100%{opacity:0}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
-<rect x="1" y="1" width="1278" height="78" rx="18" fill="#F5F9F4" stroke="#CFE0CE" stroke-width="2"/>
-<rect x="38" y="37" width="12" height="12" rx="1.92" fill="#12803A"/><text x="60" y="49" font-size="19" fill="#0C150D" font-weight="700">projects</text><text x="165.2" y="49" font-size="16" fill="#566B58">ls ~/projects | head -4</text>
+<rect x="1" y="1" width="1278" height="78" rx="18" fill="#EFF5FD" stroke="#C9DAF0" stroke-width="2"/>
+<rect x="38" y="37" width="12" height="12" rx="1.92" fill="#1463E1"/><text x="60" y="49" font-size="19" fill="#0A1526" font-weight="700">projects</text><text x="165.2" y="49" font-size="16" fill="#556983">ls ~/projects | head -4</text>
 </svg>
