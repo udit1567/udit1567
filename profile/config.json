@@ -1,0 +1,59 @@
+{
+  "username": "udit1567",
+  "name": "UDIT",
+  "fullName": "Udit Maurya",
+  "role": "Software & ML engineer building evals for AI agents",
+  "location": "Varanasi, India",
+  "photo": {
+    "file": "avatar.jpg",
+    "crop": { "x": 84, "y": 92, "size": 175 },
+    "outline": [[150,101],[175,101],[190,103],[205,108],[213,116],[226,125],[229,135],[226,143],[221,150],[230,153],[231,165],[228,177],[226,185],[221,193],[220,208],[218,222],[213,232],[225,229],[245,232],[285,245],[305,270],[320,310],[40,310],[60,295],[95,265],[128,241],[135,228],[138,222],[134,212],[127,205],[118,197],[113,187],[108,172],[104,155],[105,135],[121,112]]
+  },
+  "about": [
+    { "message": "building evals for AI agents that design PCBs at CopperPilot", "date": "now" },
+    { "message": "built SmartHive V2: ESP32 sensors, live dashboard, YOLOv8 detection", "date": "Oct 2026" },
+    { "message": "built a corrective RAG tutor that runs on local LLMs", "date": "Jun 2026" },
+    { "message": "won 2nd place at IOMATIC, IIT BHU Technex", "date": "2025" },
+    { "message": "started circuit_forge, now a 23k+ AI and hardware community", "date": "2023" },
+    { "message": "init: Data Science at IIT Madras, ECE (IoT) at MMMUT", "date": "2023" }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "python" },
+    { "name": "PyTorch", "icon": "pytorch" },
+    { "name": "scikit-learn", "icon": "scikitlearn" },
+    { "name": "Pandas", "icon": "pandas" },
+    { "name": "Seaborn", "icon": "seaborn" },
+    { "name": "OpenCV", "icon": "opencv" },
+    { "name": "Ollama", "icon": "ollama" },
+    { "name": "Arduino", "icon": "arduino" },
+    { "name": "C", "icon": "c" },
+    { "name": "Java", "icon": "openjdk" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "HTML", "icon": "html5" },
+    { "name": "CSS", "icon": "css" },
+    { "name": "Vue.js", "icon": "vuedotjs" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "Flask", "icon": "flask" },
+    { "name": "FastAPI", "icon": "fastapi" },
+    { "name": "MySQL", "icon": "mysql" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "SQLite", "icon": "sqlite" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Git", "icon": "git" },
+    { "name": "Linux", "icon": "linux" }
+  ],
+  "excludeLanguages": ["Jupyter Notebook"],
+  "projects": [
+    { "repo": "Circuit_forge", "description": "Hardware and edge AI builds, from a pocket ECG to a spider bot.", "language": "C", "tags": ["esp32", "arduino", "edge-ai"] },
+    { "repo": "SmartHive-V2", "description": "IoT dashboard with 8 live sensor channels and YOLOv8 detection.", "language": "Vue", "tags": ["iot", "flask", "yolov8"] },
+    { "repo": "corrective-rag-tutor", "description": "A tutor that grades its own sources and falls back to web search.", "language": "TypeScript", "tags": ["rag", "langgraph", "ollama"] },
+    { "repo": "ANPR", "description": "Reads number plates from live video and logs entries and exits.", "language": "Python", "tags": ["opencv", "yolo", "easyocr"] }
+  ],
+  "links": [
+    { "name": "Instagram", "icon": "instagram", "url": "https://instagram.com/circuit_forge" },
+    { "name": "GitHub", "icon": "github", "url": "https://github.com/udit1567" },
+    { "name": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/udit1567" },
+    { "name": "Portfolio", "icon": "portfolio", "url": "https://uditmaurya-dev.vercel.app" }
+  ]
+}
